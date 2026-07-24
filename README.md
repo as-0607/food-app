@@ -1,16 +1,122 @@
-# React + Vite
+# 🍽️ Food App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application that allows users to search for delicious recipes and explore detailed meal information using the Spoonacular API.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://as-0607.github.io/food-app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🔍 Search recipes by name
+- 🍕 Browse different meals
+- 📋 View recipe details
+- ⚡ Fast performance with React & Vite
+- 🌐 Fetches real-time recipe data from the Spoonacular API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Built With
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+- Spoonacular API
+
+---
+
+## 📂 Project Structure
+
+```
+food-app/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/as-0607/food-app.git
+```
+
+Navigate to the project
+
+```bash
+cd food-app
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
+VITE_SPOONACULAR_API_KEY=YOUR_API_KEY
+```
+
+> **Note:** Never commit your API key to GitHub.
+
+---
+
+## 📡 API
+
+This project uses the **Spoonacular API** to retrieve recipes and meal information. :contentReference[oaicite:0]{index=0}
+
+---
+
+## 🎯 Future Improvements
+
+- ❤️ Favorite recipes
+- 🛒 Shopping list
+- 🌙 Dark mode
+- 🔎 Advanced filters
+- 🍽️ Meal categories
+- 📖 Recipe instructions
+- ⏱️ Cooking time & nutrition facts
+
+---
+
+## 👨‍💻 Author
+
+**Abdelkader Ayman**
+
+- GitHub: https://github.com/as-0607
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
