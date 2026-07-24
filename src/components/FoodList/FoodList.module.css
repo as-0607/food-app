@@ -1,0 +1,42 @@
+.food_container {
+  height: fit-content;
+  flex: 3;
+  display: flex;
+  
+  padding: 20px;
+  flex-wrap: wrap;
+  .display_food {
+    width: 300px;
+    padding: 10px 15px;
+    background-color: #f6f6f7;
+    border-radius: 10px;
+    h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    img {
+      border-radius: 10px;
+    }
+    .display_recipe{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 280px; 
+      margin-top: 10px;
+      border-radius: 30px;
+      background-color: black;
+      padding: 10px 15px;
+      p {
+        color: white;
+        font-size: 16px;
+      }
+      button {
+        padding: 5px;
+        border-radius: 50%;
+        font-size: 16px;
+        border: 0;
+        cursor: pointer;
+      }
+    }
+  }
+}

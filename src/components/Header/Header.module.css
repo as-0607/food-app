@@ -1,0 +1,33 @@
+Header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+  background-color: white;
+  h1 {
+    font-size: 2rem;
+    span {
+      color: #ff6347;
+    }
+  }
+  .navBar {
+    display: flex;
+    padding: 0.5rem 0;
+    ul {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      li {
+        a {
+          font-size: 1.5rem;
+          text-decoration: none;
+          color: #5b5b5b;
+          &:hover {
+            color: black;
+          }
+        }
+      }
+    }
+  }
+}

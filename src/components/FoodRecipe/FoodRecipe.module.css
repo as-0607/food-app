@@ -1,0 +1,30 @@
+.recipe_container {
+  padding: 20px;
+  flex: 1;
+  height: fit-content;
+  background-color: #f6f6f7;
+  border-radius: 20px;
+  margin-top: 20px;
+  h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  img {
+    border-radius: 10px;
+  }
+  .details {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-size: 15px;
+  }
+  .list {
+    list-style: none;
+    li {
+      margin: 20px 0;
+      color: rgb(112, 112, 112);
+      font-size: 18px;
+      text-transform: capitalize;
+    }
+  }
+}
